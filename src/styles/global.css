@@ -1,0 +1,85 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color-scheme: dark light;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --border: 1px solid var(--colour-border);
+  --pane-pad: 10px;
+  --control-height: 26px;
+  --gap-xs: 4px;
+  --gap-sm: 6px;
+  --gap-md: 10px;
+  --left-width: 380px;
+  --footer-height: 26px;
+}
+
+html[data-theme='dark'] {
+  --colour-bg: #282c34;
+  --colour-bg-2: #21252b;
+  --colour-bg-3: #1e2228;
+  --colour-panel: #2c313a;
+  --colour-panel-alt: #252931;
+  --colour-text: #abb2bf;
+  --colour-text-strong: #d7dae0;
+  --colour-muted: #7f848e;
+  --colour-border: #3e4451;
+  --colour-accent: #61afef;
+  --colour-accent-2: #98c379;
+  --colour-danger: #e06c75;
+  --colour-warning: #e5c07b;
+  --colour-svg-bg: #1f2329;
+  --colour-pad: #c678dd;
+  --colour-pad-stroke: #e5c07b;
+}
+
+html[data-theme='light'] {
+  --colour-bg: #f4f5f7;
+  --colour-bg-2: #ffffff;
+  --colour-bg-3: #eceff3;
+  --colour-panel: #ffffff;
+  --colour-panel-alt: #f7f8fa;
+  --colour-text: #27303f;
+  --colour-text-strong: #10151f;
+  --colour-muted: #667085;
+  --colour-border: #c8ced8;
+  --colour-accent: #0b67b2;
+  --colour-accent-2: #1b7f42;
+  --colour-danger: #b42318;
+  --colour-warning: #926200;
+  --colour-svg-bg: #ffffff;
+  --colour-pad: #8c3ab8;
+  --colour-pad-stroke: #a15c00;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-width: 1100px;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--colour-bg);
+  color: var(--colour-text);
+  font-size: 13px;
+}
+button, input, select, textarea { font: inherit; }
+button, input, select { border-radius: 0; }
+button {
+  height: var(--control-height);
+  border: var(--border);
+  background: var(--colour-panel-alt);
+  color: var(--colour-text-strong);
+  padding: 0 9px;
+  cursor: pointer;
+}
+button:hover { border-color: var(--colour-accent); color: var(--colour-accent); }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+input, select {
+  height: var(--control-height);
+  width: 100%;
+  border: var(--border);
+  background: var(--colour-bg-3);
+  color: var(--colour-text-strong);
+  padding: 0 6px;
+}
+label { color: var(--colour-muted); }
+a { color: var(--colour-accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
